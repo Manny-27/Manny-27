@@ -1,49 +1,109 @@
-<h3 align="center">
-Hi there, I'm <a href="https://www.canva.com/design/DAFakp7Bigw/XYSyhImlESyQpno1ZhuaDw/edit" target="_blank" rel="noreferrer">Manny Alberto</a> 👋
-</h3>
 
-<h2 align="center">
-I'm a Frontend Web Developer 💻 and Designer 🎨!
-</h2> 
+<div align="center">
 
-I love the entire process of developing creative websites. I love the challenge of finding caches and spending time to meet new people.
+  <sub>SOFTWARE ENGINEER · DOMINICAN REPUBLIC 🇩🇴</sub>
 
-### 🤝 Connect with me:
+  # Manny Alberto.
 
-<a href="https://linkedin.com/in/manny-alberto-de-leon-hernandez-524118267/"><img align="left" src="https://raw.githubusercontent.com/yushi1007/yushi1007/main/images/linkedin.svg" alt="Yu Shi | LinkedIn" width="21px"/></a>
-<a href="https://www.instagram.com/"><img align="left" src="https://raw.githubusercontent.com/yushi1007/yushi1007/main/images/instagram.svg" alt="Yu Shi | Instagram" width="21px"/></a>
-- 💬 If you have any question/feedback, please do not hesitate to reach out to me!
+  ### Building thoughtful digital experiences.
 
-## 🔭 I'm currently working on
+  Frontend Engineering · Full-Stack Development
 
-- My CSS skill
+  <a href="https://linkedin.com/in/manny-alberto-de-leon-hernandez-524118267/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/Manny-27">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
 
-## 🌱 I'm currently learning
+</div>
 
-- Astro + React + Tailwind
-- React Context API
+---
 
-## 💼 Technical Skills
+## About me
 
-![](https://img.shields.io/badge/Code-React-informational?style=flat&logo=react&color=61DAFB)
-![](https://img.shields.io/badge/Code-JavaScript-informational?style=flat&logo=JavaScript&color=F7DF1E)
-![](https://img.shields.io/badge/Code-HTML5-informational?style=flat&logo=HTML5&color=E34F26)
-![](https://img.shields.io/badge/Code-SQLite-informational?style=flat&logo=SQLite&color=003B57)
-![](https://img.shields.io/badge/Code-astro-%232C2052.svg?style=flat&logo=astro&logoColor=white)
+I'm a Software Engineer from the Dominican Republic, focused on building modern web applications, intuitive interfaces, and scalable software solutions.
 
-</br>
+Currently pursuing a Master's degree in Cybersecurity while expanding my expertise in software architecture and full-stack engineering.
 
-![TailwindCSS](https://img.shields.io/badge/Style-tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white)
-![](https://img.shields.io/badge/Style-CSS3-informational?style=flat&logo=CSS3&color=1572B6)
-![](https://img.shields.io/badge/Style-styled--components-informational?style=flat&logo=styled-components&color=DB7093)
+- 🎓 Bachelor's degree in Software Engineering.
+- 🛡️ Pursuing a Master's degree in Cybersecurity.
+- 💻 Passionate about frontend engineering and software development.
+- 👨‍🏫 Computer Science and Software Development Instructor.
+- 🌎 Open to remote opportunities and collaboration.
 
+---
 
-</br>
+## Tech stack
 
-![](https://img.shields.io/badge/Tools-Figma-informational?style=flat&logo=Figma&color=F24E1E)
-![](https://img.shields.io/badge/Tools-NPM-informational?style=flat&logo=NPM&color=CB3837)
-![](https://img.shields.io/badge/Tools-Netlify-informational?style=flat&logo=netlify&color=00C7B7)
-![](https://img.shields.io/badge/Tools-Git-informational?style=flat&logo=Git&color=F05032)
-![](https://img.shields.io/badge/Tools-GitHub-informational?style=flat&logo=GitHub&color=181717)
-![](https://img.shields.io/badge/Tools-vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white)
+### Frontend
 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+### Mobile Development
+
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+
+### Backend & Databases
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+
+### Development Tools & Design
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![NPM](https://img.shields.io/badge/NPM-CB3837?style=flat-square&logo=npm&logoColor=white)
+
+---
+
+## Upcoming Projects
+
+### UI Component Library
+
+An open-source collection of customizable, accessible, and performant UI components, focused on modern web experiences and developer productivity.
+
+`TypeScript` `React` `CSS` `SVG`
+
+**Status:** Planned
+
+### Educational SaaS Platform
+
+A centralized learning platform featuring digital classrooms, interactive programming laboratories, assessments, and academic management tools.
+
+`Full-Stack Development` `SaaS` `EdTech`
+
+**Status:** Planned
+
+---
+
+## Currently exploring
+
+- Advanced TypeScript and React patterns.
+- Frontend architecture and design systems.
+- Scalable software architecture.
+- Automated testing and software quality.
+- Secure application development.
+
+---
+
+<div align="center">
+
+  **Always building. Always learning.**
+
+</div>

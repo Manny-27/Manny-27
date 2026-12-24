@@ -1,0 +1,98 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900"
+     height="254"
+     viewBox="0 0 900 254">
+
+  <g font-family="Arial, Helvetica, sans-serif">
+
+    <!-- Project 1 -->
+
+    <rect x="1" y="1"
+          width="898" height="118"
+          rx="12"
+          fill="none"
+          stroke="#8B949E"
+          stroke-opacity="0.35"/>
+
+    <g transform="translate(18, 19)"
+       fill="none"
+       stroke="#7DD3FC"
+       stroke-width="1.5"
+       stroke-linejoin="round">
+      <path d="M9 3C6 1 3 1 1 2V13C4 12 7 12 9 14C11 12 14 12 17 13V2C15 1 12 1 9 3Z"/>
+      <path d="M9 3V14"/>
+    </g>
+
+    <text x="46" y="33"
+          font-size="18"
+          font-weight="600"
+          fill="#C9D1D9">
+      UI Component Library
+    </text>
+
+    <text x="875" y="32"
+          font-size="12"
+          text-anchor="end"
+          fill="#8B949E">
+      PLANNED
+    </text>
+
+    <text x="18" y="62"
+          font-size="15"
+          fill="#8B949E">
+      An open-source collection of customizable, accessible, and performant UI components.
+    </text>
+
+    <text x="18" y="92"
+          font-size="14"
+          fill="#8B949E">
+      TypeScript · React · CSS · SVG
+    </text>
+
+    <!-- Project 2 -->
+
+    <rect x="1" y="135"
+          width="898" height="118"
+          rx="12"
+          fill="none"
+          stroke="#8B949E"
+          stroke-opacity="0.35"/>
+
+    <g transform="translate(18, 153)"
+       fill="none"
+       stroke="#7DD3FC"
+       stroke-width="1.5"
+       stroke-linejoin="round">
+      <path d="M9 3C6 1 3 1 1 2V13C4 12 7 12 9 14C11 12 14 12 17 13V2C15 1 12 1 9 3Z"/>
+      <path d="M9 3V14"/>
+    </g>
+
+    <text x="46" y="167"
+          font-size="18"
+          font-weight="600"
+          fill="#C9D1D9">
+      Educational SaaS Platform
+    </text>
+
+    <text x="875" y="166"
+          font-size="12"
+          text-anchor="end"
+          fill="#8B949E">
+      PLANNED
+    </text>
+
+    <text x="18" y="196"
+          font-size="15"
+          fill="#8B949E">
+      A learning platform with digital classrooms and interactive programming laboratories.
+    </text>
+
+    <text x="18" y="226"
+          font-size="14"
+          fill="#8B949E">
+      Full-Stack Development · SaaS · EdTech
+    </text>
+
+  </g>
+</svg>

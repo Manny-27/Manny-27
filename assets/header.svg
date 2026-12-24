@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900"
+     height="200"
+     viewBox="0 0 900 200">
+
+  <rect width="900"
+        height="200"
+        rx="16"
+        fill="#151D29"/>
+
+  <g font-family="Arial, Helvetica, sans-serif"
+     text-anchor="middle">
+
+    <text x="450" y="43"
+          font-size="13"
+          fill="#9BA5B5">
+      SOFTWARE ENGINEER · DOMINICAN REPUBLIC
+    </text>
+
+    <text x="450" y="88"
+          font-size="30"
+          font-weight="700"
+          fill="#F1F5F9">
+      Manny Alberto.
+    </text>
+
+    <text x="450" y="130"
+          font-size="20"
+          font-weight="600"
+          fill="#7DD3FC">
+      Building thoughtful digital experiences.
+    </text>
+
+    <text x="450" y="165"
+          font-size="16"
+          fill="#9BA5B5">
+      Frontend Engineering · Full-Stack Development
+    </text>
+
+  </g>
+</svg>

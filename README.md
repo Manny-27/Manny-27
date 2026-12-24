@@ -1,20 +1,18 @@
 
 <div align="center">
 
-  <sub>SOFTWARE ENGINEER · DOMINICAN REPUBLIC 🇩🇴</sub>
+  <img src="./assets/header.svg"
+       width="100%"
+       alt="Manny Alberto — Software Engineer"/>
 
-  # Manny Alberto.
-
-  ### Building thoughtful digital experiences.
-
-  Frontend Engineering · Full-Stack Development
-
-  <a href="https://linkedin.com/in/manny-alberto-de-leon-hernandez-524118267/">
-    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="40" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/Manny-27">
-    <img src="https://skillicons.dev/icons?i=github&theme=dark" height="40" alt="GitHub"/>
-  </a>
+  <p>
+    <a href="https://linkedin.com/in/manny-alberto-de-leon-hernandez-524118267/">
+      <img src="https://img.shields.io/badge/LinkedIn-151D29?style=for-the-badge&logo=linkedin&logoColor=F1F5F9" alt="LinkedIn"/>
+    </a>
+    <a href="https://github.com/Manny-27">
+      <img src="https://img.shields.io/badge/GitHub-151D29?style=for-the-badge&logo=github&logoColor=F1F5F9" alt="GitHub"/>
+    </a>
+  </p>
 
 </div>
 
@@ -92,4 +90,3 @@ A centralized learning platform featuring digital classrooms, interactive progra
   <sub>Designed with simplicity and built with purpose.</sub>
 
 </div>
-

@@ -16,7 +16,9 @@
 
 </div>
 
-## About me
+<img src="./assets/divider.svg" width="100%" height="1" alt=""/>
+
+### About me
 
 I'm a Software Engineer from the Dominican Republic, focused on building modern web applications, intuitive interfaces, and scalable software solutions.
 
@@ -28,48 +30,38 @@ Currently pursuing a Master's degree in Cybersecurity while expanding my experti
 - 👨‍🏫 Computer Science and Software Development Instructor.
 - 🌎 Open to remote opportunities and collaboration.
 
+<img src="./assets/divider.svg" width="100%" height="1" alt=""/>
 
-## Tech stack
+### Tech stack
 
-### Frontend
+**Frontend**
 
 ![Frontend](https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css&theme=dark)
 
-### Mobile Development
+**Mobile Development**
 
 ![React Native](https://skillicons.dev/icons?i=react&theme=dark)
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/expo/expo-original.svg" alt="Expo" width="48" height="48"/>
 
-### Backend & Databases
+**Backend & Databases**
 
 ![Backend and Databases](https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,sqlite,mongodb,supabase&theme=dark)
 
-### Development Tools & Design
+**Development Tools & Design**
 
 ![Development Tools and Design](https://skillicons.dev/icons?i=git,github,linux,vite,figma,npm&theme=dark)
 
+<img src="./assets/divider.svg" width="100%" height="1" alt=""/>
 
+### Upcoming Projects
 
-## Upcoming Projects
+<img src="./assets/projects.svg"
+     width="100%"
+     alt="Planned projects: UI Component Library — accessible and customizable UI components using TypeScript, React, CSS and SVG. Educational SaaS Platform — digital classrooms and programming laboratories."/>
 
-### UI Component Library
+<img src="./assets/divider.svg" width="100%" height="1" alt=""/>
 
-An open-source collection of customizable, accessible, and performant UI components, focused on modern web experiences and developer productivity.
-
-`TypeScript` `React` `CSS` `SVG`
-
-**Status:** Planned
-
-### Educational SaaS Platform
-
-A centralized learning platform featuring digital classrooms, interactive programming laboratories, assessments, and academic management tools.
-
-`Full-Stack Development` `SaaS` `EdTech`
-
-**Status:** Planned
-
-
-## Currently exploring
+### Currently exploring
 
 - Advanced TypeScript and React patterns.
 - Frontend architecture and design systems.
@@ -77,7 +69,7 @@ A centralized learning platform featuring digital classrooms, interactive progra
 - Automated testing and software quality.
 - Secure application development.
 
-
+<img src="./assets/divider.svg" width="100%" height="1" alt=""/>
 
 <div align="center">
 

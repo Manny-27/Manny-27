@@ -72,26 +72,6 @@ Currently pursuing a Master's degree in Cybersecurity while expanding my experti
 
 ---
 
-## Upcoming Projects
-
-### UI Component Library
-
-An open-source collection of customizable, accessible, and performant UI components, focused on modern web experiences and developer productivity.
-
-`TypeScript` `React` `CSS` `SVG`
-
-**Status:** Planned
-
-### Educational SaaS Platform
-
-A centralized learning platform featuring digital classrooms, interactive programming laboratories, assessments, and academic management tools.
-
-`Full-Stack Development` `SaaS` `EdTech`
-
-**Status:** Planned
-
----
-
 ## Currently exploring
 
 - Advanced TypeScript and React patterns.

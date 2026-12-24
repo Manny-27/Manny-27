@@ -16,8 +16,6 @@
 
 </div>
 
----
-
 ## About me
 
 I'm a Software Engineer from the Dominican Republic, focused on building modern web applications, intuitive interfaces, and scalable software solutions.
@@ -30,7 +28,6 @@ Currently pursuing a Master's degree in Cybersecurity while expanding my experti
 - 👨‍🏫 Computer Science and Software Development Instructor.
 - 🌎 Open to remote opportunities and collaboration.
 
----
 
 ## Tech stack
 
@@ -51,7 +48,7 @@ Currently pursuing a Master's degree in Cybersecurity while expanding my experti
 
 ![Development Tools and Design](https://skillicons.dev/icons?i=git,github,linux,vite,figma,npm&theme=dark)
 
----
+
 
 ## Upcoming Projects
 
@@ -71,7 +68,6 @@ A centralized learning platform featuring digital classrooms, interactive progra
 
 **Status:** Planned
 
----
 
 ## Currently exploring
 
@@ -81,12 +77,10 @@ A centralized learning platform featuring digital classrooms, interactive progra
 - Automated testing and software quality.
 - Secure application development.
 
----
+
 
 <div align="center">
 
   **Always building. Always learning.**
-
-  <sub>Designed with simplicity and built with purpose.</sub>
 
 </div>
